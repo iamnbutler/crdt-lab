@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-12-21T17-59-46.339Z-993e45c",
+    "timestamp": "2026-12-21T17:59:46.339Z",
+    "revision": "993e45c29d7e0f8ea4e0c992acddac16981493af",
+    "hardware": "linux-x64-AMD EPYC 9V45 96-Core Processor"
+  },
+  {
     "id": "2026-12-15T05-22-59.668Z-993e45c",
     "timestamp": "2026-12-15T05:22:59.668Z",
     "revision": "993e45c29d7e0f8ea4e0c992acddac16981493af",
